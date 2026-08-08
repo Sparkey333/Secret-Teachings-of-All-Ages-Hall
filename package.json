@@ -1,0 +1,26 @@
+{
+  "name": "secret-teachings-codex",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An interactive 3D codex dashboard built on Manly P. Hall's The Secret Teachings of All Ages (1928). A LightWalker Studios training experience.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "ingest": "node scripts/ingest-pdf.mjs",
+    "verify": "node scripts/verify-codex.mjs",
+    "test:ingest": "node scripts/test-ingest.mjs",
+    "smoke": "vite build && node scripts/smoke.mjs",
+    "fixture": "node scripts/make-fixture-pdf.mjs",
+    "test": "node scripts/verify-codex.mjs && node scripts/test-ingest.mjs && vite build && node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "^5.4.394",
+    "playwright": "^1.62.1",
+    "vite": "^7.1.12"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# The seed PDF is a large binary. Keep the drop-zone tracked, not the payload.
+# Run `npm run ingest` after placing the PDF to regenerate data/corpus/.
+source/*.pdf
+data/corpus/
