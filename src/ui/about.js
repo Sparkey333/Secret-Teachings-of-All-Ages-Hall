@@ -83,8 +83,17 @@ export function renderAbout(host, engine) {
 
     el('hr', { class: 'rule' }),
 
-    el('div', { class: 'btn-row' }, [
-      el('button', { class: 'btn', onClick: () => go(ROUTES.dashboard) }, '← Return to the Codex'),
+    el('h2', { class: 'section', text: 'Your progression' }),
+    el('p', {
+      style: { color: 'var(--vellum-dim)', fontSize: '.9rem', lineHeight: '1.6', maxWidth: '68ch', margin: '0 0 1rem' },
+      html:
+        `Progress lives in this browser's <code>localStorage</code> and nowhere else — it does not ` +
+        `follow you to another browser, another machine, or a private window. Export it to carry it across.`,
+    }),
+
+    el('div', { class: 'btn-row', style: { marginTop: 0 } }, [
+      el('button', { class: 'btn', onClick: doExport }, 'Export progress'),
+      el('button', { class: 'btn', onClick: () => fileInput.click() }, 'Import progress'),
       el(
         'button',
         {
@@ -100,7 +109,48 @@ export function renderAbout(host, engine) {
         'Reset progression',
       ),
     ]),
+
+    el('div', { class: 'btn-row' }, [
+      el('button', { class: 'btn btn--ghost', onClick: () => go(ROUTES.dashboard) }, '← Return to the Codex'),
+    ]),
   )
+
+  const fileInput = el('input', {
+    type: 'file',
+    accept: 'application/json,.json',
+    style: { display: 'none' },
+  })
+  fileInput.addEventListener('change', async () => {
+    const file = fileInput.files?.[0]
+    if (!file) return
+    try {
+      const parsed = JSON.parse(await file.text())
+      const res = state.importProgress(parsed)
+      if (res.ok) {
+        toast('Imported', `${res.chapters} chapter records restored.`, 'seal')
+        go(ROUTES.dashboard)
+      } else {
+        toast('Import failed', res.reason)
+      }
+    } catch (err) {
+      toast('Import failed', 'That file is not valid JSON.')
+    }
+    fileInput.value = ''
+  })
+  screen.append(fileInput)
+
+  function doExport() {
+    const payload = state.exportProgress()
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' })
+    const url = URL.createObjectURL(blob)
+    const stamp = new Date().toISOString().slice(0, 10)
+    const a = el('a', { href: url, download: `codex-progress-${stamp}.json` })
+    document.body.append(a)
+    a.click()
+    a.remove()
+    setTimeout(() => URL.revokeObjectURL(url), 1000)
+    toast('Exported', 'Progress saved as JSON.')
+  }
 
   host.append(screen)
 

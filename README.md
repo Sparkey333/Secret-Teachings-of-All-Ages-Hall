@@ -35,15 +35,53 @@ Progress is stored in the browser (`localStorage`). Nothing is uploaded anywhere
 
 ## Running it
 
-```bash
-npm install
-npm run dev        # http://localhost:5173
-```
+**The quickest way — no install at all.** Grab `dist-single/index.html` and open it. One
+self-contained file (~740 KB), everything inlined, no server and no network. It runs from
+`file://` by double-clicking, and it is verified to do so by the test suite.
+
+To build it yourself:
 
 ```bash
-npm run build      # → dist/, relative base, deployable anywhere
+npm install
+npm run build:single   # → dist-single/index.html
+```
+
+For development, or the ordinary multi-file bundle:
+
+```bash
+npm run dev            # http://localhost:5173
+npm run build          # → dist/
 npm run preview
 ```
+
+## What's in it
+
+**46 chambers.** Each has its own procedurally generated Three.js scene, an editorial synopsis,
+its key concepts, symbols and figures, the reading, and a trial.
+
+**138 trial questions** — three per chamber, each with an explanation revealed after you answer.
+
+**The Lexicon.** Every symbol, figure and concept in the book, indexed and cross-linked to the
+chambers it appears in. It is derived from the codex at load, so it can never drift out of step
+with the chapters. The interesting view is *Recurring*: 23 motifs that surface in more than one
+chamber — Paracelsus in eight, Robert Fludd in six, Francis Bacon in four.
+
+**Search everywhere.** `Ctrl`/`Cmd`+`K` or `/` opens a command palette over the whole codex —
+chambers, symbols, figures, concepts and destinations. Arrows move, Enter opens, Escape closes.
+
+**The Grand Trial.** A 24-question examination sampled evenly across all eight spheres from the
+full bank of 138, drawn fresh each attempt. 75% passes, 92% earns distinction, and distinction is
+recorded on the certificate. It unlocks once you hold all eight Keys.
+
+**Portable progress.** Progression lives in `localStorage`, which does not follow you between
+browsers — so About has export and import as JSON.
+
+## Controls
+
+- Move the pointer to shift any scene; the veil in *Isis* parts where you point.
+- `Ctrl`/`Cmd`+`K` or `/` — search anything.
+- On the Codex map, hover a gate node to name it, click to enter.
+- In a chamber: `←` / `→` move between gates, `Esc` returns to the map.
 
 ## Seeding the full text
 
@@ -81,28 +119,32 @@ npm run smoke         # builds, then drives the app in headless Chromium
 ```
 
 The smoke test opens all 46 chambers so every one of the 23 3D archetypes is actually
-constructed and stepped, runs a full trial, drives progression to the certificate, and fails on
-any console error or layout overflow.
+constructed and stepped, exercises the Lexicon, the command palette, a chapter trial and the
+full 24-question Grand Trial, drives progression to the certificate, and round-trips an export.
+It fails on any console error or layout overflow. `npm test` runs it twice — once against the
+bundled build and once against the single-file build, so the standalone HTML is never shipped
+untested.
 
 ## How it is put together
 
 ```
-data/codex.json          the dissected book — 46 chapters, 8 spheres, 92 trial questions
+data/codex.json          the dissected book — 46 chapters, 8 spheres, 138 trial questions
 source/                  drop-zone for the seed PDF
 scripts/
   ingest-pdf.mjs         PDF → per-chapter JSON (layout-aware paragraph recovery)
   make-fixture-pdf.mjs   synthetic stand-in PDF for testing the pipeline
   verify-codex.mjs       dataset integrity
   test-ingest.mjs        pipeline test
-  smoke.mjs              headless browser test
+  smoke.mjs              headless browser test (both builds)
 src/
-  core/state.js          progression: attunement, seals, keys, ranks, verification code
+  core/state.js          progression: attunement, seals, keys, ranks, Grand Trial, export/import
   core/codex.js          data access; optional corpus loading
+  core/lexicon.js        derived index + the search engine
   three/engine.js        one renderer, one camera, one loop
   three/builders.js      shared geometry vocabulary every scene is assembled from
   three/codexOrrery.js   the navigable armillary map on the dashboard
   three/visuals/         23 procedural archetypes (cosmic · formal · matter)
-  ui/                    dashboard, chamber, certificate, about
+  ui/                    dashboard, chamber, lexicon, palette, grand trial, certificate, about
 ```
 
 **No external assets.** Every visual is procedural geometry plus Unicode glyphs rendered to canvas
@@ -125,10 +167,11 @@ render differently — and deterministically, the same on every reload.
 
 ## Status
 
-The visual and content layers are complete: all 46 chambers, all 23 archetypes, the full trial
-system, progression, and the certificate. The deeper gamified layer — per-chapter mini-games
-beyond the trials — is the next stage, which is why every archetype is already parameterised
-rather than hard-coded.
+The visual and content layers are complete: all 46 chambers, all 23 archetypes, 138 trial
+questions, the Lexicon, search, the Grand Trial, progression and the certificate — plus a
+standalone single-file build. The remaining stage is the Knapp plate imagery: the 1928 edition
+carries 54 full-page colour plates, and extracting them from the seed PDF is the next step,
+which is why `data/codex.json` already carries a `plate` field on every chapter.
 
 ## Licence
 

@@ -151,6 +151,7 @@ export function renderAdytum(host, engine) {
     const o = state.overall(codex)
     const snap = state.snapshot()
     const r = state.rank()
+    const grand = state.grandRecord()
     const holder = (snap.holder || '').trim() || '—'
     const issued = new Date().toLocaleDateString(undefined, {
       year: 'numeric',
@@ -181,6 +182,15 @@ export function renderAdytum(host, engine) {
         el('div', { class: 'cert__body' }, [
           el('span', { html: `Conferred rank: <em>${r.name}</em> — ${r.points} lumen` }),
         ]),
+        grand.attempts && grand.best
+          ? el('div', { class: 'cert__body', style: { marginTop: '.25rem' } }, [
+              el('span', {
+                html: grand.distinction
+                  ? `Grand Trial: <em>passed with distinction</em> — ${grand.best}/${grand.outOf}`
+                  : `Grand Trial: best ${grand.best}/${grand.outOf}`,
+              }),
+            ])
+          : null,
       ]),
       el('div', { class: 'cert__foot' }, [
         el('div', {}, [

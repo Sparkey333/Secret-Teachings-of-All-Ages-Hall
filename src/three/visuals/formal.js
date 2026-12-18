@@ -598,7 +598,8 @@ export function tarot({ pal, rand, params }) {
 
   return {
     group,
-    distance: 17,
+    // Wide enough that the full arc clears the side panel and the rail.
+    distance: 20,
     update(t) {
       group.rotation.y = t * 0.11
       cards.forEach((c, i) => {

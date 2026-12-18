@@ -35,7 +35,7 @@ chapters.forEach((c, i) => {
   else archetypes.add(c.visual.archetype)
   if (!Number.isFinite(c.minutes)) errors.push(`${at}: missing minutes`)
 
-  if (!Array.isArray(c.trial) || c.trial.length < 2) errors.push(`${at}: needs >=2 trial questions`)
+  if (!Array.isArray(c.trial) || c.trial.length < 3) errors.push(`${at}: needs >=3 trial questions`)
   else
     c.trial.forEach((q, qi) => {
       const qa = `${at}.q${qi + 1}`

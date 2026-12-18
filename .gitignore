@@ -7,3 +7,4 @@ dist/
 # Run `npm run ingest` after placing the PDF to regenerate data/corpus/.
 source/*.pdf
 data/corpus/
+dist-single/

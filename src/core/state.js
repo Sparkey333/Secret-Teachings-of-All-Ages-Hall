@@ -28,6 +28,7 @@ function blank() {
     started: new Date().toISOString(),
     chapters: {},
     seen: [],
+    grand: { attempts: 0, best: 0, outOf: 0, distinction: false, lastAt: null },
   }
 }
 
@@ -118,6 +119,86 @@ export function markSeen(id) {
 export function reset() {
   data = blank()
   persist()
+}
+
+/* ------------------------------------------------------ the Grand Trial */
+
+export function grandRecord() {
+  return data.grand ?? { attempts: 0, best: 0, outOf: 0, distinction: false, lastAt: null }
+}
+
+/** Total questions available across every chapter. */
+export function bankSize(codex) {
+  return codex.chapters.reduce((a, c) => a + c.trial.length, 0)
+}
+
+/**
+ * Record an attempt at the Grand Trial. Only the best score is kept, and
+ * distinction once earned is never lost to a later weaker attempt.
+ */
+export function recordGrand(score, total, distinctionRatio = 0.92) {
+  const g = grandRecord()
+  const newBest = score > g.best
+  const earned = score / total >= distinctionRatio
+  const newDistinction = earned && !g.distinction
+  data.grand = {
+    attempts: g.attempts + 1,
+    best: Math.max(g.best, score),
+    outOf: total,
+    distinction: g.distinction || earned,
+    lastAt: new Date().toISOString(),
+  }
+  persist()
+  return { newBest, newDistinction, passed: earned }
+}
+
+/* ------------------------------------------------- export and import */
+
+/** The full progression record, as a portable object. */
+export function exportProgress() {
+  return {
+    kind: 'lightwalker.codex.progress',
+    exported: new Date().toISOString(),
+    data: structuredClone(data),
+  }
+}
+
+/**
+ * Replace progression from a previously exported object. Returns a result
+ * rather than throwing, so the UI can report precisely what was wrong.
+ */
+export function importProgress(payload) {
+  try {
+    const incoming = payload?.data ?? payload
+    if (!incoming || typeof incoming !== 'object') return { ok: false, reason: 'Not an object.' }
+    if (incoming.version !== 1) return { ok: false, reason: `Unsupported version: ${incoming.version}` }
+    if (!incoming.chapters || typeof incoming.chapters !== 'object') {
+      return { ok: false, reason: 'No chapter record found.' }
+    }
+    const merged = { ...blank(), ...incoming }
+    // Keep only well-formed chapter entries; ignore anything unrecognised.
+    const chapters = {}
+    let kept = 0
+    for (const [id, e] of Object.entries(incoming.chapters)) {
+      if (!e || typeof e !== 'object') continue
+      chapters[id] = {
+        read: !!e.read,
+        readAt: e.readAt ?? null,
+        passed: !!e.passed,
+        passedAt: e.passedAt ?? null,
+        best: Number.isFinite(e.best) ? e.best : 0,
+        attempts: Number.isFinite(e.attempts) ? e.attempts : 0,
+      }
+      kept++
+    }
+    merged.chapters = chapters
+    merged.holder = typeof incoming.holder === 'string' ? incoming.holder.slice(0, 64) : ''
+    data = merged
+    persist()
+    return { ok: true, chapters: kept }
+  } catch (err) {
+    return { ok: false, reason: err?.message ?? 'Could not read that file.' }
+  }
 }
 
 /* ---------------------------------------------------------------- derived */

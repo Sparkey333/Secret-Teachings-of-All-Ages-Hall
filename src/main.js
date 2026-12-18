@@ -9,6 +9,9 @@ import { renderDashboard } from './ui/dashboard.js'
 import { renderChamber } from './ui/chamber.js'
 import { renderAdytum } from './ui/certificate.js'
 import { renderAbout } from './ui/about.js'
+import { renderLexicon } from './ui/lexicon.js'
+import { renderGrandTrial } from './ui/grand.js'
+import { installPalette } from './ui/palette.js'
 import { clear, el } from './ui/dom.js'
 import { subscribe } from './core/state.js'
 
@@ -55,6 +58,8 @@ function route() {
 
   try {
     if (r.name === 'gate') teardown = renderChamber(shell.view, engine, r.id) ?? (() => {})
+    else if (r.name === 'lexicon') teardown = renderLexicon(shell.view, engine) ?? (() => {})
+    else if (r.name === 'grand') teardown = renderGrandTrial(shell.view, engine) ?? (() => {})
     else if (r.name === 'adytum') teardown = renderAdytum(shell.view, engine) ?? (() => {})
     else if (r.name === 'about') teardown = renderAbout(shell.view, engine) ?? (() => {})
     else teardown = renderDashboard(shell.view, engine) ?? (() => {})
@@ -75,6 +80,10 @@ window.addEventListener('hashchange', route)
 // The rail meter and HUD track progression, so they refresh on every change,
 // not only on navigation.
 subscribe(() => shell.syncChrome())
+
+const palette = installPalette()
+window.addEventListener('codex:palette', () => palette.show())
+
 route()
 
 // Reveal once the first frame is on screen.

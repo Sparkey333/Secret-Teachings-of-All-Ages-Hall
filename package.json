@@ -13,7 +13,8 @@
     "test:ingest": "node scripts/test-ingest.mjs",
     "smoke": "vite build && node scripts/smoke.mjs",
     "fixture": "node scripts/make-fixture-pdf.mjs",
-    "test": "node scripts/verify-codex.mjs && node scripts/test-ingest.mjs && vite build && node scripts/smoke.mjs"
+    "test": "node scripts/verify-codex.mjs && node scripts/test-ingest.mjs && vite build && node scripts/smoke.mjs && vite build --mode single && node scripts/smoke.mjs --single",
+    "build:single": "vite build --mode single"
   },
   "dependencies": {
     "three": "^0.185.1"
@@ -21,6 +22,7 @@
   "devDependencies": {
     "pdfjs-dist": "^5.4.394",
     "playwright": "^1.62.1",
-    "vite": "^7.1.12"
+    "vite": "^7.1.12",
+    "vite-plugin-singlefile": "^2.3.4"
   }
 }

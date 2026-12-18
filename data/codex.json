@@ -16,7 +16,10 @@
    "name": "The Threshold",
    "glyph": "◈",
    "palette": "bone",
-   "range": [1, 4],
+   "range": [
+    1,
+    4
+   ],
    "premise": "Before any symbol can be read, the reader must learn that antiquity hid its knowledge on purpose. This sphere establishes the Mystery schools as the transmission line and asks where the line begins.",
    "key": "The Key of Silence"
   },
@@ -26,7 +29,10 @@
    "name": "The Solar Gate",
    "glyph": "☉",
    "palette": "gold",
-   "range": [5, 10],
+   "range": [
+    5,
+    10
+   ],
    "premise": "Egypt's contribution: a theology written in light. Hermes, the pyramid, the veiled goddess, the sun as the visible emblem of an invisible source, and the wheel of the year that measures it.",
    "key": "The Key of Light"
   },
@@ -36,7 +42,10 @@
    "name": "Number and Harmony",
    "glyph": "△",
    "palette": "azure",
-   "range": [11, 16],
+   "range": [
+    11,
+    16
+   ],
    "premise": "Pythagoras converts mysticism into measure. Number, ratio, proportion and interval become the grammar by which the cosmos, the temple and the human body are all shown to be the same figure at different scales.",
    "key": "The Key of Proportion"
   },
@@ -46,7 +55,10 @@
    "name": "The Book of Nature",
    "glyph": "❦",
    "palette": "verdigris",
-   "range": [17, 20],
+   "range": [
+    17,
+    20
+   ],
    "premise": "The natural world read as a written page. Creatures, plants and minerals are treated as a vocabulary in which each form encodes a quality, and the initiate is taught to read the world the way one reads a text.",
    "key": "The Key of Signatures"
   },
@@ -56,7 +68,10 @@
    "name": "The Elemental Arts",
    "glyph": "🜂",
    "palette": "crimson",
-   "range": [21, 23],
+   "range": [
+    21,
+    23
+   ],
    "premise": "The operative branch, and its dangers. Ceremonial magic, the doctrine of elemental beings, and a medicine built on correspondence rather than chemistry — presented alongside Hall's own warnings about them.",
    "key": "The Key of Compulsion"
   },
@@ -66,7 +81,10 @@
    "name": "The Tree of Life",
    "glyph": "🜔",
    "palette": "indigo",
-   "range": [24, 29],
+   "range": [
+    24,
+    29
+   ],
    "premise": "Hebrew esotericism as the most complete surviving map of emanation. Ten spheres, twenty-two paths, four worlds, and the claim that scripture, the human body and the temple are one diagram in three notations.",
    "key": "The Key of Emanation"
   },
@@ -76,7 +94,10 @@
    "name": "The Rose Cross and the Great Work",
    "glyph": "✠",
    "palette": "amber",
-   "range": [30, 37],
+   "range": [
+    30,
+    37
+   ],
    "premise": "The seventeenth century's invisible college and the laboratory that was also a temple. Rosicrucian manifestos, alchemical process, and the persistent argument that the metal to be transmuted is the operator.",
    "key": "The Key of Transmutation"
   },
@@ -86,7 +107,10 @@
    "name": "The Hidden Hand",
    "glyph": "✥",
    "palette": "violet",
-   "range": [38, 46],
+   "range": [
+    38,
+    46
+   ],
    "premise": "Where the stream surfaces in the modern world: ciphers, Masonic symbolism, mystic Christianity, Islam, the Americas — and Hall's closing account of who has carried the tradition and to what end.",
    "key": "The Key of Continuance"
   }
@@ -106,12 +130,31 @@
     "Symbol survives where doctrine is suppressed"
    ],
    "symbols": [
-    { "g": "◈", "n": "The veiled threshold" },
-    { "g": "☿", "n": "Hermes, guide of initiates" },
-    { "g": "🜃", "n": "The candidate as unrefined matter" }
+    {
+     "g": "◈",
+     "n": "The veiled threshold"
+    },
+    {
+     "g": "☿",
+     "n": "Hermes, guide of initiates"
+    },
+    {
+     "g": "🜃",
+     "n": "The candidate as unrefined matter"
+    }
    ],
-   "figures": ["Plato", "Pythagoras", "Orpheus", "Iamblichus"],
-   "visual": { "archetype": "orrery", "mode": "mysteries", "palette": "bone", "seed": 101 },
+   "figures": [
+    "Plato",
+    "Pythagoras",
+    "Orpheus",
+    "Iamblichus"
+   ],
+   "visual": {
+    "archetype": "orrery",
+    "mode": "mysteries",
+    "palette": "bone",
+    "seed": 101
+   },
    "plate": "The initiate before the veiled sanctuary",
    "minutes": 24,
    "trial": [
@@ -136,6 +179,17 @@
      ],
      "c": 2,
      "note": "Hall insists these are not two doctrines but two depths of one, which is why the surface can be left in plain sight."
+    },
+    {
+     "q": "What does Hall mean by calling the Mystery schools institutions rather than cults?",
+     "a": [
+      "They owned property and paid taxes",
+      "They taught a graded curriculum and admitted candidates by stages",
+      "They were licensed by the state",
+      "They met in permanent buildings rather than in the open"
+     ],
+     "c": 1,
+     "note": "The claim is pedagogical: grades, probation and examination are the marks of a school, and Hall reads the Mysteries as schools throughout."
     }
    ]
   },
@@ -153,12 +207,31 @@
     "Rite as experiential teaching rather than performance"
    ],
    "symbols": [
-    { "g": "🌾", "n": "The ear of grain, Eleusis" },
-    { "g": "🍇", "n": "Vine of Dionysus" },
-    { "g": "🜍", "n": "The dismembered and reassembled body" }
+    {
+     "g": "🌾",
+     "n": "The ear of grain, Eleusis"
+    },
+    {
+     "g": "🍇",
+     "n": "Vine of Dionysus"
+    },
+    {
+     "g": "🜍",
+     "n": "The dismembered and reassembled body"
+    }
    ],
-   "figures": ["Demeter", "Persephone", "Orpheus", "Dionysus"],
-   "visual": { "archetype": "orrery", "mode": "descent", "palette": "bone", "seed": 102 },
+   "figures": [
+    "Demeter",
+    "Persephone",
+    "Orpheus",
+    "Dionysus"
+   ],
+   "visual": {
+    "archetype": "orrery",
+    "mode": "descent",
+    "palette": "bone",
+    "seed": 102
+   },
    "plate": "The Eleusinian procession",
    "minutes": 26,
    "trial": [
@@ -183,6 +256,17 @@
      ],
      "c": 2,
      "note": "The god's death is the soul's embodiment; the restoration is its liberation. The rite makes the candidate rehearse both."
+    },
+    {
+     "q": "The Dionysian Artificers are significant to Hall's argument because they were:",
+     "a": [
+      "A guild of builders who carried a doctrine alongside a trade",
+      "The priesthood of the Eleusinian rites",
+      "A military order protecting the temples",
+      "A school of dramatic poets only"
+     ],
+     "c": 0,
+     "note": "A builders' guild with an inner teaching is exactly the form Hall later finds in Freemasonry, which is why he flags it this early."
     }
    ]
   },
@@ -200,12 +284,31 @@
     "A single archaic source implied by convergent structure"
    ],
    "symbols": [
-    { "g": "🐂", "n": "The Mithraic bull" },
-    { "g": "🌳", "n": "Yggdrasil, the world tree" },
-    { "g": "☥", "n": "Ankh, the key of life" }
+    {
+     "g": "🐂",
+     "n": "The Mithraic bull"
+    },
+    {
+     "g": "🌳",
+     "n": "Yggdrasil, the world tree"
+    },
+    {
+     "g": "☥",
+     "n": "Ankh, the key of life"
+    }
    ],
-   "figures": ["Mithras", "Odin", "the Druids", "Simon Magus"],
-   "visual": { "archetype": "orrery", "mode": "diaspora", "palette": "bone", "seed": 103 },
+   "figures": [
+    "Mithras",
+    "Odin",
+    "the Druids",
+    "Simon Magus"
+   ],
+   "visual": {
+    "archetype": "orrery",
+    "mode": "diaspora",
+    "palette": "bone",
+    "seed": 103
+   },
    "plate": "The Mithraic tauroctony",
    "minutes": 25,
    "trial": [
@@ -230,6 +333,17 @@
      ],
      "c": 1,
      "note": "The seven grades map to planetary spheres — the ascent through the degrees is an ascent through the cosmos."
+    },
+    {
+     "q": "In the Gnostic cosmology Hall surveys, the aeons are:",
+     "a": [
+      "Ages of fixed historical length",
+      "Successive emanations descending from the unknowable source",
+      "The seven visible planets",
+      "Angels assigned to guard the elements"
+     ],
+     "c": 1,
+     "note": "Emanation rather than fabrication — the same structure that returns in the Qabbalistic cosmogony of chapter twenty-five."
     }
    ]
   },
@@ -247,12 +361,31 @@
     "Cataclysm and diaspora as a transmission mechanism"
    ],
    "symbols": [
-    { "g": "◎", "n": "Concentric rings of land and water" },
-    { "g": "🔱", "n": "Trident of Poseidon" },
-    { "g": "🌊", "n": "The submerging flood" }
+    {
+     "g": "◎",
+     "n": "Concentric rings of land and water"
+    },
+    {
+     "g": "🔱",
+     "n": "Trident of Poseidon"
+    },
+    {
+     "g": "🌊",
+     "n": "The submerging flood"
+    }
    ],
-   "figures": ["Plato", "Solon", "Poseidon", "Francis Bacon"],
-   "visual": { "archetype": "rings", "mode": "atlantis", "palette": "bone", "seed": 104 },
+   "figures": [
+    "Plato",
+    "Solon",
+    "Poseidon",
+    "Francis Bacon"
+   ],
+   "visual": {
+    "archetype": "rings",
+    "mode": "atlantis",
+    "palette": "bone",
+    "seed": 104
+   },
    "plate": "The concentric island city",
    "minutes": 23,
    "trial": [
@@ -277,6 +410,17 @@
      ],
      "c": 0,
      "note": "Atlantis answers the question Part Three raised: if the schools share a parent, where was it?"
+    },
+    {
+     "q": "Hall's euhemerist reading of the ancient gods treats them as:",
+     "a": [
+      "Pure allegories with no historical referent",
+      "Personified natural forces only",
+      "Deified rulers and culture-bearers remembered as divine",
+      "Later literary inventions of the poets"
+     ],
+     "c": 2,
+     "note": "Euhemerism lets the Atlantean priest-kings survive into myth as gods, which is how Hall links the cataclysm to the world's religions."
     }
    ]
   },
@@ -294,12 +438,31 @@
     "Hermes as patron of writing, measure and initiation"
    ],
    "symbols": [
-    { "g": "☿", "n": "Mercury / Hermes" },
-    { "g": "⚕", "n": "The caduceus" },
-    { "g": "🜁", "n": "The Emerald Tablet" }
+    {
+     "g": "☿",
+     "n": "Mercury / Hermes"
+    },
+    {
+     "g": "⚕",
+     "n": "The caduceus"
+    },
+    {
+     "g": "🜁",
+     "n": "The Emerald Tablet"
+    }
    ],
-   "figures": ["Thoth", "Hermes Trismegistus", "Poimandres", "Ma'at"],
-   "visual": { "archetype": "caduceus", "mode": "hermes", "palette": "gold", "seed": 105 },
+   "figures": [
+    "Thoth",
+    "Hermes Trismegistus",
+    "Poimandres",
+    "Ma'at"
+   ],
+   "visual": {
+    "archetype": "caduceus",
+    "mode": "hermes",
+    "palette": "gold",
+    "seed": 105
+   },
    "plate": "Hermes Trismegistus with the tablet",
    "minutes": 27,
    "trial": [
@@ -324,6 +487,17 @@
      ],
      "c": 2,
      "note": "The syncretism is the point — the figure names a lineage of transmission rather than one person."
+    },
+    {
+     "q": "In the Divine Pymander, Poimandres appears to Hermes as:",
+     "a": [
+      "An earthly teacher met on the road",
+      "A visionary revealer of the cosmic mind",
+      "A rival magician to be defeated",
+      "The personified city of Alexandria"
+     ],
+     "c": 1,
+     "note": "The text is a revelation dialogue: the vision, not a human master, delivers the cosmology."
     }
    ]
   },
@@ -341,12 +515,30 @@
     "Geometry of the structure as an encoded canon"
    ],
    "symbols": [
-    { "g": "△", "n": "The pyramid" },
-    { "g": "👁", "n": "The unfinished capstone and eye" },
-    { "g": "🜏", "n": "The open sarcophagus" }
+    {
+     "g": "△",
+     "n": "The pyramid"
+    },
+    {
+     "g": "👁",
+     "n": "The unfinished capstone and eye"
+    },
+    {
+     "g": "🜏",
+     "n": "The open sarcophagus"
+    }
    ],
-   "figures": ["Khufu", "Osiris", "the Hierophant"],
-   "visual": { "archetype": "pyramid", "mode": "initiation", "palette": "gold", "seed": 106 },
+   "figures": [
+    "Khufu",
+    "Osiris",
+    "the Hierophant"
+   ],
+   "visual": {
+    "archetype": "pyramid",
+    "mode": "initiation",
+    "palette": "gold",
+    "seed": 106
+   },
    "plate": "Section of the Great Pyramid showing the passages",
    "minutes": 26,
    "trial": [
@@ -371,6 +563,17 @@
      ],
      "c": 2,
      "note": "Lying in the coffer enacts the death of the lower nature that every Mystery rite dramatises."
+    },
+    {
+     "q": "Why does Hall treat the pyramid's proportions as evidence rather than ornament?",
+     "a": [
+      "Because they match the dimensions of Solomon's Temple",
+      "Because they were dictated by the limits of the quarry",
+      "Because he reads them as a deliberately encoded canon of knowledge",
+      "Because they are unique among Egyptian structures"
+     ],
+     "c": 2,
+     "note": "Encoded measure is the recurring claim: a builder who knows the canon can leave it in the stone for whoever can read it."
     }
    ]
   },
@@ -388,12 +591,31 @@
     "The Black Isis and the black madonna lineage"
    ],
    "symbols": [
-    { "g": "☾", "n": "The lunar crescent" },
-    { "g": "🜛", "n": "Throne hieroglyph of Isis" },
-    { "g": "𓂀", "n": "The eye restored" }
+    {
+     "g": "☾",
+     "n": "The lunar crescent"
+    },
+    {
+     "g": "🜛",
+     "n": "Throne hieroglyph of Isis"
+    },
+    {
+     "g": "𓂀",
+     "n": "The eye restored"
+    }
    ],
-   "figures": ["Isis", "Osiris", "Horus", "Typhon (Set)"],
-   "visual": { "archetype": "veil", "mode": "isis", "palette": "gold", "seed": 107 },
+   "figures": [
+    "Isis",
+    "Osiris",
+    "Horus",
+    "Typhon (Set)"
+   ],
+   "visual": {
+    "archetype": "veil",
+    "mode": "isis",
+    "palette": "gold",
+    "seed": 107
+   },
    "plate": "The veiled Isis of Sais",
    "minutes": 25,
    "trial": [
@@ -418,6 +640,17 @@
      ],
      "c": 1,
      "note": "Dismemberment is dispersion into multiplicity; the gathering of the parts is the return to unity the initiate rehearses."
+    },
+    {
+     "q": "Hall connects Isis to the black madonnas chiefly to show that:",
+     "a": [
+      "The same archetype persisted under a later religion's imagery",
+      "Egyptian artists preferred dark pigments",
+      "The cult of Isis was formally adopted by the Church",
+      "Both figures were historical queens"
+     ],
+     "c": 0,
+     "note": "Continuity of archetype under changed names is the book's method applied to a single figure."
     }
    ]
   },
@@ -435,12 +668,31 @@
     "Solstice and equinox as ritual anchors"
    ],
    "symbols": [
-    { "g": "☉", "n": "The solar disc with central point" },
-    { "g": "🦅", "n": "The eagle, solar bird" },
-    { "g": "✺", "n": "The rayed monstrance" }
+    {
+     "g": "☉",
+     "n": "The solar disc with central point"
+    },
+    {
+     "g": "🦅",
+     "n": "The eagle, solar bird"
+    },
+    {
+     "g": "✺",
+     "n": "The rayed monstrance"
+    }
    ],
-   "figures": ["Ra", "Apollo", "Sol Invictus", "Helios"],
-   "visual": { "archetype": "sunburst", "mode": "threefold", "palette": "gold", "seed": 108 },
+   "figures": [
+    "Ra",
+    "Apollo",
+    "Sol Invictus",
+    "Helios"
+   ],
+   "visual": {
+    "archetype": "sunburst",
+    "mode": "threefold",
+    "palette": "gold",
+    "seed": 108
+   },
    "plate": "The solar disc with radiating hands",
    "minutes": 24,
    "trial": [
@@ -465,6 +717,17 @@
      ],
      "c": 2,
      "note": "The threefold sun matches the threefold constitution of the human being — the correspondence doctrine applied."
+    },
+    {
+     "q": "The solstices and equinoxes function in solar theology as:",
+     "a": [
+      "Dates of agricultural taxation",
+      "Ritual anchors marking the stations of the solar narrative",
+      "The only days on which temples opened",
+      "Markers of the precessional ages"
+     ],
+     "c": 1,
+     "note": "Birth, death and resurrection are hung on the four turning points of the year, which is why the saviour narrative follows the solar one."
     }
    ]
   },
@@ -482,12 +745,30 @@
     "Four triplicities and three quadruplicities"
    ],
    "symbols": [
-    { "g": "♈", "n": "Aries, the head" },
-    { "g": "♌", "n": "Leo, the heart" },
-    { "g": "♓", "n": "Pisces, the feet" }
+    {
+     "g": "♈",
+     "n": "Aries, the head"
+    },
+    {
+     "g": "♌",
+     "n": "Leo, the heart"
+    },
+    {
+     "g": "♓",
+     "n": "Pisces, the feet"
+    }
    ],
-   "figures": ["Ptolemy", "Manilius", "the Chaldean astronomers"],
-   "visual": { "archetype": "zodiac", "mode": "melothesia", "palette": "gold", "seed": 109 },
+   "figures": [
+    "Ptolemy",
+    "Manilius",
+    "the Chaldean astronomers"
+   ],
+   "visual": {
+    "archetype": "zodiac",
+    "mode": "melothesia",
+    "palette": "gold",
+    "seed": 109
+   },
    "plate": "The zodiacal man",
    "minutes": 28,
    "trial": [
@@ -512,6 +793,17 @@
      ],
      "c": 2,
      "note": "The vernal point drifts backwards through the signs, producing the great ages Hall uses to date symbolic changes."
+    },
+    {
+     "q": "The three quadruplicities of the zodiac are:",
+     "a": [
+      "Fire, earth, air and water",
+      "Cardinal, fixed and mutable",
+      "North, south and east",
+      "Dawn, noon and dusk"
+     ],
+     "c": 1,
+     "note": "Four triplicities give the elements; three quadruplicities give the modes. Twelve signs are the product of the two schemes."
     }
    ]
   },
@@ -529,12 +821,30 @@
     "Tabular symbolism: position itself carries meaning"
    ],
    "symbols": [
-    { "g": "▤", "n": "The three registers" },
-    { "g": "🜚", "n": "The central shrine of Isis" },
-    { "g": "𓊹", "n": "The enthroned governors" }
+    {
+     "g": "▤",
+     "n": "The three registers"
+    },
+    {
+     "g": "🜚",
+     "n": "The central shrine of Isis"
+    },
+    {
+     "g": "𓊹",
+     "n": "The enthroned governors"
+    }
    ],
-   "figures": ["Cardinal Bembo", "Athanasius Kircher", "Éliphas Lévi"],
-   "visual": { "archetype": "veil", "mode": "bembine", "palette": "gold", "seed": 110 },
+   "figures": [
+    "Cardinal Bembo",
+    "Athanasius Kircher",
+    "Éliphas Lévi"
+   ],
+   "visual": {
+    "archetype": "veil",
+    "mode": "bembine",
+    "palette": "gold",
+    "seed": 110
+   },
    "plate": "The Bembine Table with its three registers",
    "minutes": 22,
    "trial": [
@@ -559,6 +869,17 @@
      ],
      "c": 2,
      "note": "Kircher supplied the seventeenth-century Egyptological reading; Lévi supplied the occult synthesis Hall follows."
+    },
+    {
+     "q": "The Bembine Table takes its name from:",
+     "a": [
+      "The Egyptian priest who commissioned it",
+      "Cardinal Bembo, who owned it in the sixteenth century",
+      "The town where it was unearthed",
+      "Its bronze and enamel construction"
+     ],
+     "c": 1,
+     "note": "It is named for an owner, not a maker — a reminder that the object's provenance is European as much as Egyptian."
     }
    ]
   },
@@ -576,12 +897,30 @@
     "Sacred siting: place chosen for effect, not convenience"
    ],
    "symbols": [
-    { "g": "🌀", "n": "The labyrinth" },
-    { "g": "⛩", "n": "The oracular temple" },
-    { "g": "🜨", "n": "The omphalos, world navel" }
+    {
+     "g": "🌀",
+     "n": "The labyrinth"
+    },
+    {
+     "g": "⛩",
+     "n": "The oracular temple"
+    },
+    {
+     "g": "🜨",
+     "n": "The omphalos, world navel"
+    }
    ],
-   "figures": ["The Pythia", "Daedalus", "Artemis of Ephesus"],
-   "visual": { "archetype": "platonics", "mode": "wonders", "palette": "azure", "seed": 111 },
+   "figures": [
+    "The Pythia",
+    "Daedalus",
+    "Artemis of Ephesus"
+   ],
+   "visual": {
+    "archetype": "platonics",
+    "mode": "wonders",
+    "palette": "azure",
+    "seed": 111
+   },
    "plate": "The oracle of Delphi",
    "minutes": 23,
    "trial": [
@@ -606,6 +945,17 @@
      ],
      "c": 1,
      "note": "Scale is evidence of intention; the intention is what he is reading for."
+    },
+    {
+     "q": "The omphalos at Delphi was understood as:",
+     "a": [
+      "The tomb of the first Pythia",
+      "A boundary stone between city-states",
+      "The navel of the world, its fixed centre",
+      "An altar for burnt offerings"
+     ],
+     "c": 2,
+     "note": "A world-centre stone — the same function Hall later assigns the Ka'aba in chapter forty-four."
     }
    ]
   },
@@ -623,12 +973,31 @@
     "Consonance discovered as whole-number ratio"
    ],
    "symbols": [
-    { "g": "🜂", "n": "The tetractys" },
-    { "g": "✩", "n": "The pentagram, sign of recognition" },
-    { "g": "🝪", "n": "The monochord" }
+    {
+     "g": "🜂",
+     "n": "The tetractys"
+    },
+    {
+     "g": "✩",
+     "n": "The pentagram, sign of recognition"
+    },
+    {
+     "g": "🝪",
+     "n": "The monochord"
+    }
    ],
-   "figures": ["Pythagoras", "Theano", "Philolaus", "Iamblichus"],
-   "visual": { "archetype": "monochord", "mode": "life", "palette": "azure", "seed": 112 },
+   "figures": [
+    "Pythagoras",
+    "Theano",
+    "Philolaus",
+    "Iamblichus"
+   ],
+   "visual": {
+    "archetype": "monochord",
+    "mode": "life",
+    "palette": "azure",
+    "seed": 112
+   },
    "plate": "Pythagoras and the harmonic ratios",
    "minutes": 27,
    "trial": [
@@ -653,6 +1022,17 @@
      ],
      "c": 2,
      "note": "2:1, 3:2 and 4:3 give octave, fifth and fourth — number is shown to govern sensation, which grounds the whole harmonic cosmology."
+    },
+    {
+     "q": "The pentagram served the Pythagoreans as:",
+     "a": [
+      "A sign of mutual recognition among members",
+      "A diagram for surveying land",
+      "An emblem of the god Apollo alone",
+      "A calendar of the five-day week"
+     ],
+     "c": 0,
+     "note": "A private token of recognition is what a secret order needs; the geometry carried meaning on top of that function."
     }
    ]
   },
@@ -670,12 +1050,31 @@
     "Five Platonic solids assigned to the elements and the cosmos"
    ],
    "symbols": [
-    { "g": "•", "n": "The monad" },
-    { "g": "∴", "n": "The tetractys" },
-    { "g": "⬠", "n": "The dodecahedron, the whole" }
+    {
+     "g": "•",
+     "n": "The monad"
+    },
+    {
+     "g": "∴",
+     "n": "The tetractys"
+    },
+    {
+     "g": "⬠",
+     "n": "The dodecahedron, the whole"
+    }
    ],
-   "figures": ["Pythagoras", "Plato", "Nicomachus", "Euclid"],
-   "visual": { "archetype": "platonics", "mode": "decad", "palette": "azure", "seed": 113 },
+   "figures": [
+    "Pythagoras",
+    "Plato",
+    "Nicomachus",
+    "Euclid"
+   ],
+   "visual": {
+    "archetype": "platonics",
+    "mode": "decad",
+    "palette": "azure",
+    "seed": 113
+   },
    "plate": "The tetractys and the regular solids",
    "minutes": 29,
    "trial": [
@@ -692,9 +1091,25 @@
     },
     {
      "q": "Which solid was assigned to the cosmos as a whole rather than to a single element?",
-     "a": ["The tetrahedron", "The cube", "The dodecahedron", "The octahedron"],
+     "a": [
+      "The tetrahedron",
+      "The cube",
+      "The dodecahedron",
+      "The octahedron"
+     ],
      "c": 2,
      "note": "Fire, earth, air and water take the other four; the dodecahedron is reserved for the universe itself."
+    },
+    {
+     "q": "In Pythagorean number theory, odd and even are read as:",
+     "a": [
+      "Lucky and unlucky",
+      "Male and female, limited and unlimited",
+      "Earthly and heavenly",
+      "Visible and invisible"
+     ],
+     "c": 1,
+     "note": "Number carries gender and quality, not just magnitude — the step that makes arithmetic a branch of philosophy."
     }
    ]
   },
@@ -712,12 +1127,31 @@
     "The temple built to the measure of the body"
    ],
    "symbols": [
-    { "g": "✚", "n": "The body as cross" },
-    { "g": "◯", "n": "Circle of spirit about the figure" },
-    { "g": "▢", "n": "Square of matter beneath it" }
+    {
+     "g": "✚",
+     "n": "The body as cross"
+    },
+    {
+     "g": "◯",
+     "n": "Circle of spirit about the figure"
+    },
+    {
+     "g": "▢",
+     "n": "Square of matter beneath it"
+    }
    ],
-   "figures": ["Vitruvius", "Agrippa", "Leonardo da Vinci", "Paracelsus"],
-   "visual": { "archetype": "vitruvian", "mode": "microcosm", "palette": "azure", "seed": 114 },
+   "figures": [
+    "Vitruvius",
+    "Agrippa",
+    "Leonardo da Vinci",
+    "Paracelsus"
+   ],
+   "visual": {
+    "archetype": "vitruvian",
+    "mode": "microcosm",
+    "palette": "azure",
+    "seed": 114
+   },
    "plate": "The human figure in the circle and square",
    "minutes": 26,
    "trial": [
@@ -742,6 +1176,17 @@
      ],
      "c": 2,
      "note": "If the body models the cosmos, building to the body is building to the cosmos."
+    },
+    {
+     "q": "Hall's microcosm doctrine implies that self-knowledge is:",
+     "a": [
+      "A private matter with no cosmological bearing",
+      "Possible only after mastering astronomy",
+      "Simultaneously knowledge of the universe",
+      "Forbidden to the uninitiated"
+     ],
+     "c": 2,
+     "note": "If the body models the cosmos, the Delphic \"know thyself\" becomes an instruction in cosmology."
     }
    ]
   },
@@ -759,12 +1204,31 @@
     "The raising as the pattern of regeneration"
    ],
    "symbols": [
-    { "g": "🜍", "n": "The sprig of acacia" },
-    { "g": "⚒", "n": "The working tools turned weapons" },
-    { "g": "🏛", "n": "The unfinished temple" }
+    {
+     "g": "🜍",
+     "n": "The sprig of acacia"
+    },
+    {
+     "g": "⚒",
+     "n": "The working tools turned weapons"
+    },
+    {
+     "g": "🏛",
+     "n": "The unfinished temple"
+    }
    ],
-   "figures": ["Hiram Abiff", "King Solomon", "Hiram of Tyre", "the three Fellowcrafts"],
-   "visual": { "archetype": "pillars", "mode": "hiram", "palette": "azure", "seed": 115 },
+   "figures": [
+    "Hiram Abiff",
+    "King Solomon",
+    "Hiram of Tyre",
+    "the three Fellowcrafts"
+   ],
+   "visual": {
+    "archetype": "pillars",
+    "mode": "hiram",
+    "palette": "azure",
+    "seed": 115
+   },
    "plate": "The raising of the Master Builder",
    "minutes": 28,
    "trial": [
@@ -789,6 +1253,17 @@
      ],
      "c": 0,
      "note": "Osiris, Dionysus and Hiram are the same instruction in three idioms."
+    },
+    {
+     "q": "The sprig of acacia placed at Hiram's grave signifies:",
+     "a": [
+      "The immortality of the soul",
+      "The wood used in the Temple's construction",
+      "Mourning for a lost craftsman",
+      "The boundary of the burial ground"
+     ],
+     "c": 0,
+     "note": "An evergreen marks what does not die — the same signature logic applied to plants in chapter nineteen."
     }
    ]
   },
@@ -806,12 +1281,31 @@
     "The Lambdoma as a table of ratio"
    ],
    "symbols": [
-    { "g": "🝪", "n": "The monochord of the world" },
-    { "g": "🌈", "n": "The seven colours and seven tones" },
-    { "g": "♫", "n": "The consonant intervals" }
+    {
+     "g": "🝪",
+     "n": "The monochord of the world"
+    },
+    {
+     "g": "🌈",
+     "n": "The seven colours and seven tones"
+    },
+    {
+     "g": "♫",
+     "n": "The consonant intervals"
+    }
    ],
-   "figures": ["Pythagoras", "Robert Fludd", "Kepler", "Boethius"],
-   "visual": { "archetype": "monochord", "mode": "spheres", "palette": "azure", "seed": 116 },
+   "figures": [
+    "Pythagoras",
+    "Robert Fludd",
+    "Kepler",
+    "Boethius"
+   ],
+   "visual": {
+    "archetype": "monochord",
+    "mode": "spheres",
+    "palette": "azure",
+    "seed": 116
+   },
    "plate": "The celestial monochord",
    "minutes": 27,
    "trial": [
@@ -836,6 +1330,17 @@
      ],
      "c": 2,
      "note": "Treating the soul as a tuned structure makes music an applied science rather than an amusement."
+    },
+    {
+     "q": "The ratio 3:2 produces which interval?",
+     "a": [
+      "The octave",
+      "The fifth",
+      "The fourth",
+      "The major third"
+     ],
+     "c": 1,
+     "note": "2:1 is the octave, 3:2 the fifth, 4:3 the fourth — the three consonances the monochord demonstrates."
     }
    ]
   },
@@ -853,12 +1358,30 @@
     "The phoenix and the doctrine of cyclic renewal"
    ],
    "symbols": [
-    { "g": "🐍", "n": "The ouroboros" },
-    { "g": "🪲", "n": "The scarab of Khepri" },
-    { "g": "🔥", "n": "The phoenix in its burning" }
+    {
+     "g": "🐍",
+     "n": "The ouroboros"
+    },
+    {
+     "g": "🪲",
+     "n": "The scarab of Khepri"
+    },
+    {
+     "g": "🔥",
+     "n": "The phoenix in its burning"
+    }
    ],
-   "figures": ["Horapollo", "Pliny the Elder", "Khepri"],
-   "visual": { "archetype": "glyphfield", "mode": "bestiary", "palette": "verdigris", "seed": 117 },
+   "figures": [
+    "Horapollo",
+    "Pliny the Elder",
+    "Khepri"
+   ],
+   "visual": {
+    "archetype": "glyphfield",
+    "mode": "bestiary",
+    "palette": "verdigris",
+    "seed": 117
+   },
    "plate": "The phoenix rising from the pyre",
    "minutes": 24,
    "trial": [
@@ -883,6 +1406,17 @@
      ],
      "c": 0,
      "note": "The apparent self-origination made it the natural sign for a principle that is its own cause."
+    },
+    {
+     "q": "The phoenix is distinguished from other solar birds by:",
+     "a": [
+      "Its origin in a cycle of self-consumption and rebirth",
+      "Its association with the moon",
+      "Its role as a messenger between gods",
+      "Its appearance only at the equinoxes"
+     ],
+     "c": 0,
+     "note": "Combustion followed by renewal makes it the emblem of cyclic regeneration rather than merely of the sun."
     }
    ]
   },
@@ -900,12 +1434,30 @@
     "The unicorn's horn as the single directed will"
    ],
    "symbols": [
-    { "g": "🦁", "n": "Leo, the lion of the tetramorph" },
-    { "g": "🦅", "n": "The eagle of Scorpio" },
-    { "g": "🐎", "n": "The unicorn" }
+    {
+     "g": "🦁",
+     "n": "Leo, the lion of the tetramorph"
+    },
+    {
+     "g": "🦅",
+     "n": "The eagle of Scorpio"
+    },
+    {
+     "g": "🐎",
+     "n": "The unicorn"
+    }
    ],
-   "figures": ["The Sphinx of Giza", "Ezekiel", "the evangelists"],
-   "visual": { "archetype": "glyphfield", "mode": "composite", "palette": "verdigris", "seed": 118 },
+   "figures": [
+    "The Sphinx of Giza",
+    "Ezekiel",
+    "the evangelists"
+   ],
+   "visual": {
+    "archetype": "glyphfield",
+    "mode": "composite",
+    "palette": "verdigris",
+    "seed": 118
+   },
    "plate": "The four beasts of the vision",
    "minutes": 23,
    "trial": [
@@ -930,6 +1482,17 @@
      ],
      "c": 2,
      "note": "The hybrid is a sentence, not an animal — reading it means reading each component in turn."
+    },
+    {
+     "q": "The sphinx as Hall reads it encodes:",
+     "a": [
+      "A riddle with a single verbal answer",
+      "The fourfold constitution of the human being",
+      "The boundary of the Egyptian kingdom",
+      "A portrait of a specific pharaoh"
+     ],
+     "c": 1,
+     "note": "Human head, lion body, bull flanks and eagle wings assemble the same quaternary as the cherubic beasts."
     }
    ]
   },
@@ -947,12 +1510,30 @@
     "Evergreen and acacia as tokens of the deathless"
    ],
    "symbols": [
-    { "g": "🪷", "n": "The lotus on the waters" },
-    { "g": "🌹", "n": "The rose of the adepts" },
-    { "g": "🌳", "n": "The tree of the worlds" }
+    {
+     "g": "🪷",
+     "n": "The lotus on the waters"
+    },
+    {
+     "g": "🌹",
+     "n": "The rose of the adepts"
+    },
+    {
+     "g": "🌳",
+     "n": "The tree of the worlds"
+    }
    ],
-   "figures": ["Paracelsus", "Yggdrasil", "the Bodhi tree"],
-   "visual": { "archetype": "herbarium", "mode": "signatures", "palette": "verdigris", "seed": 119 },
+   "figures": [
+    "Paracelsus",
+    "Yggdrasil",
+    "the Bodhi tree"
+   ],
+   "visual": {
+    "archetype": "herbarium",
+    "mode": "signatures",
+    "palette": "verdigris",
+    "seed": 119
+   },
    "plate": "The lotus opening upon the waters",
    "minutes": 22,
    "trial": [
@@ -977,6 +1558,17 @@
      ],
      "c": 2,
      "note": "Roots in mud, bloom in air — the whole path in a single organism."
+    },
+    {
+     "q": "The world tree is described as an axis mundi because it:",
+     "a": [
+      "Grows taller than any other plant",
+      "Marks the centre of a sacred grove",
+      "Joins the underworld, the earth and the heavens along one vertical",
+      "Was planted at the founding of each city"
+     ],
+     "c": 2,
+     "note": "Roots below, trunk at the middle, branches above: three worlds threaded on one axis."
     }
    ]
   },
@@ -994,18 +1586,41 @@
     "Crystalline order as evidence of formative pattern"
    ],
    "symbols": [
-    { "g": "🜚", "n": "Gold, the sun's metal" },
-    { "g": "🜛", "n": "Silver, the moon's metal" },
-    { "g": "💎", "n": "The twelve stones of the breastplate" }
+    {
+     "g": "🜚",
+     "n": "Gold, the sun's metal"
+    },
+    {
+     "g": "🜛",
+     "n": "Silver, the moon's metal"
+    },
+    {
+     "g": "💎",
+     "n": "The twelve stones of the breastplate"
+    }
    ],
-   "figures": ["Aaron", "Paracelsus", "Theophrastus"],
-   "visual": { "archetype": "lattice", "mode": "minerals", "palette": "verdigris", "seed": 120 },
+   "figures": [
+    "Aaron",
+    "Paracelsus",
+    "Theophrastus"
+   ],
+   "visual": {
+    "archetype": "lattice",
+    "mode": "minerals",
+    "palette": "verdigris",
+    "seed": 120
+   },
    "plate": "The breastplate of the high priest",
    "minutes": 21,
    "trial": [
     {
      "q": "In the classical scheme, which metal belongs to the Moon?",
-     "a": ["Gold", "Silver", "Copper", "Lead"],
+     "a": [
+      "Gold",
+      "Silver",
+      "Copper",
+      "Lead"
+     ],
      "c": 1,
      "note": "Gold to Sol, silver to Luna, quicksilver to Mercury, copper to Venus, iron to Mars, tin to Jupiter, lead to Saturn."
     },
@@ -1019,6 +1634,17 @@
      ],
      "c": 2,
      "note": "Twelve stones tie the tribes to the zodiac, making the vestment a wearable cosmological chart."
+    },
+    {
+     "q": "In the planetary scheme of metals, iron belongs to:",
+     "a": [
+      "Jupiter",
+      "Saturn",
+      "Mars",
+      "Venus"
+     ],
+     "c": 2,
+     "note": "Iron to Mars, tin to Jupiter, lead to Saturn, copper to Venus — the martial metal to the martial planet."
     }
    ]
   },
@@ -1036,12 +1662,31 @@
     "Hall's explicit warning against the operative path"
    ],
    "symbols": [
-    { "g": "⛧", "n": "The reversed pentagram of sorcery" },
-    { "g": "◯", "n": "The protective circle" },
-    { "g": "🕯", "n": "The lamps of the operation" }
+    {
+     "g": "⛧",
+     "n": "The reversed pentagram of sorcery"
+    },
+    {
+     "g": "◯",
+     "n": "The protective circle"
+    },
+    {
+     "g": "🕯",
+     "n": "The lamps of the operation"
+    }
    ],
-   "figures": ["Solomon (of the grimoires)", "Cornelius Agrippa", "Éliphas Lévi", "Faust"],
-   "visual": { "archetype": "seals", "mode": "goetia", "palette": "crimson", "seed": 121 },
+   "figures": [
+    "Solomon (of the grimoires)",
+    "Cornelius Agrippa",
+    "Éliphas Lévi",
+    "Faust"
+   ],
+   "visual": {
+    "archetype": "seals",
+    "mode": "goetia",
+    "palette": "crimson",
+    "seed": 121
+   },
    "plate": "The magician within the circle",
    "minutes": 25,
    "trial": [
@@ -1066,6 +1711,17 @@
      ],
      "c": 2,
      "note": "He documents the tradition thoroughly precisely so the reader can recognise and refuse it."
+    },
+    {
+     "q": "The circle in ceremonial operation functions as:",
+     "a": [
+      "A boundary containing and protecting the operator",
+      "A seat for the assembled witnesses",
+      "A sundial marking the hour of the rite",
+      "A decorative convention without function"
+     ],
+     "c": 0,
+     "note": "Circle for the magician, triangle for what is called — containment is the whole architecture of the practice."
     }
    ]
   },
@@ -1083,19 +1739,45 @@
     "Elementals as lacking the immortal principle of man"
    ],
    "symbols": [
-    { "g": "🜃", "n": "Earth — the gnome" },
-    { "g": "🜄", "n": "Water — the undine" },
-    { "g": "🜁", "n": "Air — the sylph" },
-    { "g": "🜂", "n": "Fire — the salamander" }
+    {
+     "g": "🜃",
+     "n": "Earth — the gnome"
+    },
+    {
+     "g": "🜄",
+     "n": "Water — the undine"
+    },
+    {
+     "g": "🜁",
+     "n": "Air — the sylph"
+    },
+    {
+     "g": "🜂",
+     "n": "Fire — the salamander"
+    }
    ],
-   "figures": ["Paracelsus", "the Comte de Gabalis", "Robert Fludd"],
-   "visual": { "archetype": "elements", "mode": "quaternary", "palette": "crimson", "seed": 122 },
+   "figures": [
+    "Paracelsus",
+    "the Comte de Gabalis",
+    "Robert Fludd"
+   ],
+   "visual": {
+    "archetype": "elements",
+    "mode": "quaternary",
+    "palette": "crimson",
+    "seed": 122
+   },
    "plate": "The four elemental kingdoms",
    "minutes": 24,
    "trial": [
     {
      "q": "Which elemental order is assigned to fire?",
-     "a": ["Gnomes", "Undines", "Sylphs", "Salamanders"],
+     "a": [
+      "Gnomes",
+      "Undines",
+      "Sylphs",
+      "Salamanders"
+     ],
      "c": 3,
      "note": "Earth/gnome, water/undine, air/sylph, fire/salamander — the Paracelsian quaternary."
     },
@@ -1109,6 +1791,17 @@
      ],
      "c": 1,
      "note": "The asymmetry is the doctrine's whole point: it makes the human being uniquely responsible."
+    },
+    {
+     "q": "Paracelsus is central to this chapter because he:",
+     "a": [
+      "First catalogued the elements chemically",
+      "Systematised the elemental orders as a natural philosophy",
+      "Denied the existence of elemental beings",
+      "Translated the Greek sources into Latin"
+     ],
+     "c": 1,
+     "note": "Hall's whole quaternary of gnome, undine, sylph and salamander comes through Paracelsus."
     }
    ]
   },
@@ -1126,12 +1819,31 @@
     "Iatrochemistry as the bridge to modern chemistry"
    ],
    "symbols": [
-    { "g": "⚕", "n": "The staff of Asclepius" },
-    { "g": "🜹", "n": "The three principles: salt, sulphur, mercury" },
-    { "g": "🝯", "n": "The alembic of the physician" }
+    {
+     "g": "⚕",
+     "n": "The staff of Asclepius"
+    },
+    {
+     "g": "🜹",
+     "n": "The three principles: salt, sulphur, mercury"
+    },
+    {
+     "g": "🝯",
+     "n": "The alembic of the physician"
+    }
    ],
-   "figures": ["Paracelsus", "Culpeper", "Asclepius", "Van Helmont"],
-   "visual": { "archetype": "alembic", "mode": "pharmacy", "palette": "crimson", "seed": 123 },
+   "figures": [
+    "Paracelsus",
+    "Culpeper",
+    "Asclepius",
+    "Van Helmont"
+   ],
+   "visual": {
+    "archetype": "alembic",
+    "mode": "pharmacy",
+    "palette": "crimson",
+    "seed": 123
+   },
    "plate": "The Paracelsian physician at his furnace",
    "minutes": 23,
    "trial": [
@@ -1156,6 +1868,17 @@
      ],
      "c": 2,
      "note": "Salt is body, sulphur soul, mercury spirit — the tria prima underlying both the medicine and the alchemy."
+    },
+    {
+     "q": "In the tria prima, sulphur corresponds to:",
+     "a": [
+      "The body",
+      "The soul",
+      "The spirit",
+      "The mineral residue"
+     ],
+     "c": 1,
+     "note": "Salt is body, sulphur soul, mercury spirit — the triad that governs both the medicine and the alchemy."
     }
    ]
   },
@@ -1173,12 +1896,31 @@
     "Gematria, notarikon and temurah as decoding methods"
    ],
    "symbols": [
-    { "g": "א", "n": "Aleph, the first letter" },
-    { "g": "🜔", "n": "The four worlds" },
-    { "g": "📜", "n": "The oral Torah" }
+    {
+     "g": "א",
+     "n": "Aleph, the first letter"
+    },
+    {
+     "g": "🜔",
+     "n": "The four worlds"
+    },
+    {
+     "g": "📜",
+     "n": "The oral Torah"
+    }
    ],
-   "figures": ["Moses", "Simeon ben Yochai", "Isaac Luria", "Knorr von Rosenroth"],
-   "visual": { "archetype": "sephiroth", "mode": "letters", "palette": "indigo", "seed": 124 },
+   "figures": [
+    "Moses",
+    "Simeon ben Yochai",
+    "Isaac Luria",
+    "Knorr von Rosenroth"
+   ],
+   "visual": {
+    "archetype": "sephiroth",
+    "mode": "letters",
+    "palette": "indigo",
+    "seed": 124
+   },
    "plate": "The Qabbalistic letters of creation",
    "minutes": 28,
    "trial": [
@@ -1203,6 +1945,17 @@
      ],
      "c": 0,
      "note": "Peshat, remez, derash, sod — one text with four simultaneous depths, exactly the exoteric/esoteric structure of chapter one."
+    },
+    {
+     "q": "Temurah operates by:",
+     "a": [
+      "Summing the numerical values of letters",
+      "Reading a word as the initials of a phrase",
+      "Substituting letters by a fixed cipher scheme",
+      "Reciting the text in reverse order"
+     ],
+     "c": 2,
+     "note": "Gematria counts, notarikon expands, temurah substitutes — three distinct operations on one text."
     }
    ]
   },
@@ -1220,12 +1973,30 @@
     "Four worlds: Atziluth, Briah, Yetzirah, Assiah"
    ],
    "symbols": [
-    { "g": "○", "n": "Ain, the limitless nothing" },
-    { "g": "✧", "n": "The first point of light" },
-    { "g": "▽", "n": "The descending worlds" }
+    {
+     "g": "○",
+     "n": "Ain, the limitless nothing"
+    },
+    {
+     "g": "✧",
+     "n": "The first point of light"
+    },
+    {
+     "g": "▽",
+     "n": "The descending worlds"
+    }
    ],
-   "figures": ["Isaac Luria", "Moses Cordovero", "Robert Fludd"],
-   "visual": { "archetype": "sephiroth", "mode": "emanation", "palette": "indigo", "seed": 125 },
+   "figures": [
+    "Isaac Luria",
+    "Moses Cordovero",
+    "Robert Fludd"
+   ],
+   "visual": {
+    "archetype": "sephiroth",
+    "mode": "emanation",
+    "palette": "indigo",
+    "seed": 125
+   },
    "plate": "The emanation of the worlds from the Ain Soph",
    "minutes": 27,
    "trial": [
@@ -1250,6 +2021,17 @@
      ],
      "c": 1,
      "note": "Emanation, creation, formation, action — from nearest the source to the physical world."
+    },
+    {
+     "q": "Tzimtzum names:",
+     "a": [
+      "The first emanated light",
+      "The contraction by which the limitless makes room for creation",
+      "The final restoration of all things",
+      "The barrier between the upper and lower waters"
+     ],
+     "c": 1,
+     "note": "Creation begins with a withdrawal, not an act of construction — a genuinely unusual move among cosmogonies."
     }
    ]
   },
@@ -1267,12 +2049,30 @@
     "Adam Kadmon: the Tree as the archetypal human form"
    ],
    "symbols": [
-    { "g": "👑", "n": "Kether, the crown" },
-    { "g": "🜔", "n": "Tiphareth, the beauty at the centre" },
-    { "g": "🜨", "n": "Malkuth, the kingdom" }
+    {
+     "g": "👑",
+     "n": "Kether, the crown"
+    },
+    {
+     "g": "🜔",
+     "n": "Tiphareth, the beauty at the centre"
+    },
+    {
+     "g": "🜨",
+     "n": "Malkuth, the kingdom"
+    }
    ],
-   "figures": ["Adam Kadmon", "Isaac Luria", "Athanasius Kircher"],
-   "visual": { "archetype": "sephiroth", "mode": "tree", "palette": "indigo", "seed": 126 },
+   "figures": [
+    "Adam Kadmon",
+    "Isaac Luria",
+    "Athanasius Kircher"
+   ],
+   "visual": {
+    "archetype": "sephiroth",
+    "mode": "tree",
+    "palette": "indigo",
+    "seed": 126
+   },
    "plate": "The Tree of the Sephiroth",
    "minutes": 30,
    "trial": [
@@ -1297,6 +2097,17 @@
      ],
      "c": 2,
      "note": "Left is severity, right is mercy, and the centre is the reconciling column — the same two-pillars-and-a-mean structure as Jachin and Boaz."
+    },
+    {
+     "q": "Tiphareth occupies which position on the Tree?",
+     "a": [
+      "The crown at the summit",
+      "The centre of the middle pillar",
+      "The base, touching the material world",
+      "The head of the pillar of severity"
+     ],
+     "c": 1,
+     "note": "Central position makes it the point of balance and the mediator between crown and kingdom."
     }
    ]
   },
@@ -1314,12 +2125,31 @@
     "Genesis as a cosmological cipher rather than chronicle"
    ],
    "symbols": [
-    { "g": "☯", "n": "The divided androgyne" },
-    { "g": "🍎", "n": "The fruit of the knowledge of opposites" },
-    { "g": "🜍", "n": "Adam Kadmon, the archetypal man" }
+    {
+     "g": "☯",
+     "n": "The divided androgyne"
+    },
+    {
+     "g": "🍎",
+     "n": "The fruit of the knowledge of opposites"
+    },
+    {
+     "g": "🜍",
+     "n": "Adam Kadmon, the archetypal man"
+    }
    ],
-   "figures": ["Adam Kadmon", "Eve", "the Elohim", "Philo"],
-   "visual": { "archetype": "sephiroth", "mode": "adam", "palette": "indigo", "seed": 127 },
+   "figures": [
+    "Adam Kadmon",
+    "Eve",
+    "the Elohim",
+    "Philo"
+   ],
+   "visual": {
+    "archetype": "sephiroth",
+    "mode": "adam",
+    "palette": "indigo",
+    "seed": 127
+   },
    "plate": "Adam Kadmon, the grand man of the universe",
    "minutes": 26,
    "trial": [
@@ -1344,6 +2174,17 @@
      ],
      "c": 2,
      "note": "Unity dividing into polarity is the same move as the monad becoming the dyad in Pythagorean number."
+    },
+    {
+     "q": "Reading Genesis as a cipher rather than a chronicle means treating the text as:",
+     "a": [
+      "Historically false and therefore worthless",
+      "A cosmological structure clothed in narrative",
+      "A late forgery by Hellenistic scribes",
+      "A legal code for the priesthood"
+     ],
+     "c": 1,
+     "note": "The narrative is the vehicle; the cosmology is the cargo. This is the PaRDeS method applied to the opening chapters."
     }
    ]
   },
@@ -1361,12 +2202,30 @@
     "Concealment by triviality: doctrine hidden in a game"
    ],
    "symbols": [
-    { "g": "🃏", "n": "The Fool, unnumbered" },
-    { "g": "🜏", "n": "The Wheel of Fortune" },
-    { "g": "🗝", "n": "The twenty-two keys" }
+    {
+     "g": "🃏",
+     "n": "The Fool, unnumbered"
+    },
+    {
+     "g": "🜏",
+     "n": "The Wheel of Fortune"
+    },
+    {
+     "g": "🗝",
+     "n": "The twenty-two keys"
+    }
    ],
-   "figures": ["Court de Gébelin", "Éliphas Lévi", "Papus"],
-   "visual": { "archetype": "tarot", "mode": "majors", "palette": "indigo", "seed": 128 },
+   "figures": [
+    "Court de Gébelin",
+    "Éliphas Lévi",
+    "Papus"
+   ],
+   "visual": {
+    "archetype": "tarot",
+    "mode": "majors",
+    "palette": "indigo",
+    "seed": 128
+   },
    "plate": "The twenty-two major trumps",
    "minutes": 29,
    "trial": [
@@ -1391,6 +2250,17 @@
      ],
      "c": 2,
      "note": "Triviality as camouflage — the same protective logic as allegory, in a different medium."
+    },
+    {
+     "q": "The four tarot suits are mapped to:",
+     "a": [
+      "The four seasons only",
+      "The four elements and the four Qabbalistic worlds",
+      "The four cardinal virtues",
+      "The four evangelists"
+     ],
+     "c": 1,
+     "note": "Suits to elements and worlds, trumps to letters and paths — the deck mirrors the Tree twice over."
     }
    ]
   },
@@ -1408,12 +2278,31 @@
     "Portable temple: the sanctuary as body, not building"
    ],
    "symbols": [
-    { "g": "🕎", "n": "The seven-branched candlestick" },
-    { "g": "📦", "n": "The ark within the veil" },
-    { "g": "🜂", "n": "The altar of burnt offering" }
+    {
+     "g": "🕎",
+     "n": "The seven-branched candlestick"
+    },
+    {
+     "g": "📦",
+     "n": "The ark within the veil"
+    },
+    {
+     "g": "🜂",
+     "n": "The altar of burnt offering"
+    }
    ],
-   "figures": ["Moses", "Aaron", "Bezaleel", "Josephus"],
-   "visual": { "archetype": "rings", "mode": "tabernacle", "palette": "indigo", "seed": 129 },
+   "figures": [
+    "Moses",
+    "Aaron",
+    "Bezaleel",
+    "Josephus"
+   ],
+   "visual": {
+    "archetype": "rings",
+    "mode": "tabernacle",
+    "palette": "indigo",
+    "seed": 129
+   },
    "plate": "Plan of the tabernacle and its courts",
    "minutes": 25,
    "trial": [
@@ -1438,6 +2327,17 @@
      ],
      "c": 2,
      "note": "Seven lamps recur throughout the book as the planetary set — here placed inside the sanctuary."
+    },
+    {
+     "q": "The holy of holies was entered:",
+     "a": [
+      "Daily by any priest on duty",
+      "By the high priest alone, once a year",
+      "By the whole congregation at festivals",
+      "Only by the reigning king"
+     ],
+     "c": 1,
+     "note": "Maximum restriction at the centre is what makes the plan a diagram of graded initiation."
     }
    ]
   },
@@ -1455,12 +2355,31 @@
     "Public controversy as itself a form of transmission"
    ],
    "symbols": [
-    { "g": "✠", "n": "The rose upon the cross" },
-    { "g": "🜛", "n": "The seven-sided vault" },
-    { "g": "🕯", "n": "The perpetual lamp of the tomb" }
+    {
+     "g": "✠",
+     "n": "The rose upon the cross"
+    },
+    {
+     "g": "🜛",
+     "n": "The seven-sided vault"
+    },
+    {
+     "g": "🕯",
+     "n": "The perpetual lamp of the tomb"
+    }
    ],
-   "figures": ["Christian Rosenkreuz", "Johann Valentin Andreae", "Robert Fludd", "Michael Maier"],
-   "visual": { "archetype": "rosecross", "mode": "fraternity", "palette": "amber", "seed": 130 },
+   "figures": [
+    "Christian Rosenkreuz",
+    "Johann Valentin Andreae",
+    "Robert Fludd",
+    "Michael Maier"
+   ],
+   "visual": {
+    "archetype": "rosecross",
+    "mode": "fraternity",
+    "palette": "amber",
+    "seed": 130
+   },
    "plate": "The opening of the vault of Christian Rosenkreuz",
    "minutes": 27,
    "trial": [
@@ -1485,6 +2404,17 @@
      ],
      "c": 2,
      "note": "The heptagonal vault is a cosmological diagram — the tomb is itself the doctrine."
+    },
+    {
+     "q": "The Rosicrucian brethren were said to reconvene:",
+     "a": [
+      "Every seven years, on a fixed day",
+      "Once annually, at the house of the Holy Spirit",
+      "Only at the death of a member",
+      "Never, after the founder's burial"
+     ],
+     "c": 1,
+     "note": "An annual reunion at an unnamed house is one of the manifestos' signature details — concrete enough to intrigue, vague enough to protect."
     }
    ]
   },
@@ -1502,12 +2432,31 @@
     "Universal reformation: science and religion reunited"
    ],
    "symbols": [
-    { "g": "🌹", "n": "The rose of unfoldment" },
-    { "g": "✚", "n": "The cross of the four elements" },
-    { "g": "🜔", "n": "The threefold world" }
+    {
+     "g": "🌹",
+     "n": "The rose of unfoldment"
+    },
+    {
+     "g": "✚",
+     "n": "The cross of the four elements"
+    },
+    {
+     "g": "🜔",
+     "n": "The threefold world"
+    }
    ],
-   "figures": ["Robert Fludd", "Michael Maier", "Thomas Vaughan", "Paracelsus"],
-   "visual": { "archetype": "rosecross", "mode": "tenets", "palette": "amber", "seed": 131 },
+   "figures": [
+    "Robert Fludd",
+    "Michael Maier",
+    "Thomas Vaughan",
+    "Paracelsus"
+   ],
+   "visual": {
+    "archetype": "rosecross",
+    "mode": "tenets",
+    "palette": "amber",
+    "seed": 131
+   },
    "plate": "The rose blooming at the heart of the cross",
    "minutes": 24,
    "trial": [
@@ -1532,6 +2481,17 @@
      ],
      "c": 1,
      "note": "Cross as the fourfold material order, rose as what opens at its centre."
+    },
+    {
+     "q": "The obligation to wear no distinguishing habit served to:",
+     "a": [
+      "Keep the order invisible within ordinary society",
+      "Save the cost of robes",
+      "Comply with sumptuary law",
+      "Distinguish them from monastic orders in doctrine"
+     ],
+     "c": 0,
+     "note": "Concealment as operating principle: an order you cannot identify cannot be suppressed."
     }
    ]
   },
@@ -1549,12 +2509,30 @@
     "Demonstration of interpretive method on worked examples"
    ],
    "symbols": [
-    { "g": "▦", "n": "The emblematic plate" },
-    { "g": "🜔", "n": "Fused Qabbalistic and alchemical schemata" },
-    { "g": "👁", "n": "The eye at the apex" }
+    {
+     "g": "▦",
+     "n": "The emblematic plate"
+    },
+    {
+     "g": "🜔",
+     "n": "Fused Qabbalistic and alchemical schemata"
+    },
+    {
+     "g": "👁",
+     "n": "The eye at the apex"
+    }
    ],
-   "figures": ["Robert Fludd", "Jacob Böhme", "Dionysius Freher"],
-   "visual": { "archetype": "rosecross", "mode": "emblems", "palette": "amber", "seed": 132 },
+   "figures": [
+    "Robert Fludd",
+    "Jacob Böhme",
+    "Dionysius Freher"
+   ],
+   "visual": {
+    "archetype": "rosecross",
+    "mode": "emblems",
+    "palette": "amber",
+    "seed": 132
+   },
    "plate": "The fifteen composite figures",
    "minutes": 26,
    "trial": [
@@ -1579,6 +2557,17 @@
      ],
      "c": 1,
      "note": "The chapter is a lesson in reading, using the densest available specimens."
+    },
+    {
+     "q": "Reading an emblematic plate properly requires attending to:",
+     "a": [
+      "The engraver's signature alone",
+      "Only the central figure",
+      "Position, scale and relation among every element",
+      "The caption, which always states the meaning"
+     ],
+     "c": 2,
+     "note": "In an emblem, placement is syntax — what sits above what, and at what size, is part of the argument."
     }
    ]
   },
@@ -1596,12 +2585,31 @@
     "Transmutation of metals as a figure for the operator"
    ],
    "symbols": [
-    { "g": "🜚", "n": "Gold, the perfected metal" },
-    { "g": "🜍", "n": "Sulphur, the soul" },
-    { "g": "🜛", "n": "The philosophical mercury" }
+    {
+     "g": "🜚",
+     "n": "Gold, the perfected metal"
+    },
+    {
+     "g": "🜍",
+     "n": "Sulphur, the soul"
+    },
+    {
+     "g": "🜛",
+     "n": "The philosophical mercury"
+    }
    ],
-   "figures": ["Hermes", "Nicholas Flamel", "Paracelsus", "Basil Valentine"],
-   "visual": { "archetype": "alembic", "mode": "adepts", "palette": "amber", "seed": 133 },
+   "figures": [
+    "Hermes",
+    "Nicholas Flamel",
+    "Paracelsus",
+    "Basil Valentine"
+   ],
+   "visual": {
+    "archetype": "alembic",
+    "mode": "adepts",
+    "palette": "amber",
+    "seed": 133
+   },
    "plate": "The alchemist in his laboratory",
    "minutes": 25,
    "trial": [
@@ -1626,6 +2634,17 @@
      ],
      "c": 2,
      "note": "The same protective encryption established in chapter one, applied to an operative discipline."
+    },
+    {
+     "q": "Nicholas Flamel is remembered in the tradition chiefly for:",
+     "a": [
+      "Founding a university of chemistry",
+      "His reported success with the stone and the wealth that followed",
+      "Translating the Emerald Tablet into French",
+      "Denouncing alchemy late in life"
+     ],
+     "c": 1,
+     "note": "A scrivener whose sudden endowments were read as proof of transmutation — the adept biography in its classic form."
     }
    ]
   },
@@ -1643,12 +2662,30 @@
     "The art as acceleration of a natural process"
    ],
    "symbols": [
-    { "g": "🜹", "n": "The three principles" },
-    { "g": "🝮", "n": "The prima materia" },
-    { "g": "🜎", "n": "The vessel of the art" }
+    {
+     "g": "🜹",
+     "n": "The three principles"
+    },
+    {
+     "g": "🝮",
+     "n": "The prima materia"
+    },
+    {
+     "g": "🜎",
+     "n": "The vessel of the art"
+    }
    ],
-   "figures": ["Geber", "Roger Bacon", "Arnold of Villanova"],
-   "visual": { "archetype": "alembic", "mode": "theory", "palette": "amber", "seed": 134 },
+   "figures": [
+    "Geber",
+    "Roger Bacon",
+    "Arnold of Villanova"
+   ],
+   "visual": {
+    "archetype": "alembic",
+    "mode": "theory",
+    "palette": "amber",
+    "seed": 134
+   },
    "plate": "The philosophical egg",
    "minutes": 26,
    "trial": [
@@ -1673,6 +2710,17 @@
      ],
      "c": 2,
      "note": "The embryology of metals is what makes the art a midwifery rather than a fabrication."
+    },
+    {
+     "q": "Calling the vessel the philosophical egg points to:",
+     "a": [
+      "Its fragility under heat",
+      "Gestation: something living matures within it",
+      "Its manufacture from eggshell lime",
+      "The shape required for even distillation"
+     ],
+     "c": 1,
+     "note": "The egg metaphor carries the embryology of metals — the art midwifes a growth already under way."
     }
    ]
   },
@@ -1690,12 +2738,30 @@
     "The operator transformed by the operation"
    ],
    "symbols": [
-    { "g": "🜏", "n": "Nigredo, the blackening" },
-    { "g": "🜃", "n": "Albedo, the whitening" },
-    { "g": "🜂", "n": "Rubedo, the reddening" }
+    {
+     "g": "🜏",
+     "n": "Nigredo, the blackening"
+    },
+    {
+     "g": "🜃",
+     "n": "Albedo, the whitening"
+    },
+    {
+     "g": "🜂",
+     "n": "Rubedo, the reddening"
+    }
    ],
-   "figures": ["Nicholas Flamel", "Basil Valentine", "Thomas Norton"],
-   "visual": { "archetype": "alembic", "mode": "opus", "palette": "amber", "seed": 135 },
+   "figures": [
+    "Nicholas Flamel",
+    "Basil Valentine",
+    "Thomas Norton"
+   ],
+   "visual": {
+    "archetype": "alembic",
+    "mode": "opus",
+    "palette": "amber",
+    "seed": 135
+   },
    "plate": "The stages of the Great Work",
    "minutes": 27,
    "trial": [
@@ -1712,9 +2778,25 @@
     },
     {
      "q": "The interior reading of the Great Work holds that the true subject of transmutation is:",
-     "a": ["Lead", "The sealed vessel", "The operator", "The furnace"],
+     "a": [
+      "Lead",
+      "The sealed vessel",
+      "The operator",
+      "The furnace"
+     ],
      "c": 2,
      "note": "The laboratory work and the inner work are held to run in parallel — this is the doubleness of the art."
+    },
+    {
+     "q": "Besides transmuting metals, the philosopher's stone was credited with:",
+     "a": [
+      "Rendering the bearer invisible",
+      "Acting as a universal medicine",
+      "Translating any written language",
+      "Commanding the elemental orders"
+     ],
+     "c": 1,
+     "note": "Stone and panacea are the same substance under two descriptions: perfection of metal, perfection of body."
     }
    ]
   },
@@ -1732,18 +2814,40 @@
     "A single codex as a complete curriculum"
    ],
    "symbols": [
-    { "g": "🝳", "n": "The illuminated plate" },
-    { "g": "🜔", "n": "The sequence of operations" },
-    { "g": "🕯", "n": "The regulated fire" }
+    {
+     "g": "🝳",
+     "n": "The illuminated plate"
+    },
+    {
+     "g": "🜔",
+     "n": "The sequence of operations"
+    },
+    {
+     "g": "🕯",
+     "n": "The regulated fire"
+    }
    ],
-   "figures": ["Claudius de Dominico Celentano", "Michael Maier"],
-   "visual": { "archetype": "alembic", "mode": "codex", "palette": "amber", "seed": 136 },
+   "figures": [
+    "Claudius de Dominico Celentano",
+    "Michael Maier"
+   ],
+   "visual": {
+    "archetype": "alembic",
+    "mode": "codex",
+    "palette": "amber",
+    "seed": 136
+   },
    "plate": "Plates from the 1606 manuscript",
    "minutes": 22,
    "trial": [
     {
      "q": "The Celentano manuscript dates from:",
-     "a": ["1306", "1456", "1606", "1756"],
+     "a": [
+      "1306",
+      "1456",
+      "1606",
+      "1756"
+     ],
      "c": 2,
      "note": "A 1606 illuminated codex, contemporary with the Rosicrucian manifestos."
     },
@@ -1757,6 +2861,17 @@
      ],
      "c": 1,
      "note": "The series is the argument; a plate lifted out of order loses most of its content."
+    },
+    {
+     "q": "Colour in an illuminated alchemical manuscript carries:",
+     "a": [
+      "Only decorative value",
+      "Technical information about the stage of the work",
+      "The patron's heraldic identity",
+      "A dating convention for scribes"
+     ],
+     "c": 1,
+     "note": "Because the work is tracked by colour change, colour in the plate is data, not ornament."
     }
    ]
   },
@@ -1774,18 +2889,40 @@
     "Coniunctio: union of opposites as the completed work"
    ],
    "symbols": [
-    { "g": "♔", "n": "The king, solar principle" },
-    { "g": "♕", "n": "The queen, lunar principle" },
-    { "g": "💍", "n": "The wedding, their conjunction" }
+    {
+     "g": "♔",
+     "n": "The king, solar principle"
+    },
+    {
+     "g": "♕",
+     "n": "The queen, lunar principle"
+    },
+    {
+     "g": "💍",
+     "n": "The wedding, their conjunction"
+    }
    ],
-   "figures": ["Christian Rosenkreutz", "Johann Valentin Andreae"],
-   "visual": { "archetype": "rosecross", "mode": "wedding", "palette": "amber", "seed": 137 },
+   "figures": [
+    "Christian Rosenkreutz",
+    "Johann Valentin Andreae"
+   ],
+   "visual": {
+    "archetype": "rosecross",
+    "mode": "wedding",
+    "palette": "amber",
+    "seed": 137
+   },
    "plate": "The marriage of the king and queen",
    "minutes": 26,
    "trial": [
     {
      "q": "The Chymical Wedding is structured as a narrative of:",
-     "a": ["Three nights", "Seven days", "Twelve labours", "Forty days"],
+     "a": [
+      "Three nights",
+      "Seven days",
+      "Twelve labours",
+      "Forty days"
+     ],
      "c": 1,
      "note": "Seven days, matching the seven planets and the seven-sided vault of chapter thirty."
     },
@@ -1799,6 +2936,17 @@
      ],
      "c": 1,
      "note": "Coniunctio — the reunion of the polarity that chapter twenty-seven described as the original division."
+    },
+    {
+     "q": "The weighing of the guests in the Chymical Wedding dramatises:",
+     "a": [
+      "A test separating the fit from the presumptuous",
+      "The collection of an entrance fee",
+      "A census of the invited kingdoms",
+      "The division of an inheritance"
+     ],
+     "c": 0,
+     "note": "A scale that rejects most arrivals is the Mystery schools' probationary screening, staged as allegory."
     }
    ]
   },
@@ -1816,12 +2964,31 @@
     "A literary corpus used as a vehicle for doctrine"
    ],
    "symbols": [
-    { "g": "🐖", "n": "The Baconian hog rebus" },
-    { "g": "🅰", "n": "The light-and-dark alphabet" },
-    { "g": "🌊", "n": "New Atlantis" }
+    {
+     "g": "🐖",
+     "n": "The Baconian hog rebus"
+    },
+    {
+     "g": "🅰",
+     "n": "The light-and-dark alphabet"
+    },
+    {
+     "g": "🌊",
+     "n": "New Atlantis"
+    }
    ],
-   "figures": ["Francis Bacon", "William Shakespeare", "Ben Jonson", "Ignatius Donnelly"],
-   "visual": { "archetype": "cipher", "mode": "bacon", "palette": "violet", "seed": 138 },
+   "figures": [
+    "Francis Bacon",
+    "William Shakespeare",
+    "Ben Jonson",
+    "Ignatius Donnelly"
+   ],
+   "visual": {
+    "archetype": "cipher",
+    "mode": "bacon",
+    "palette": "violet",
+    "seed": 138
+   },
    "plate": "The Shakespeare folio headpiece",
    "minutes": 28,
    "trial": [
@@ -1846,6 +3013,17 @@
      ],
      "c": 2,
      "note": "The argument rests on the physical printed artefacts rather than on documentary testimony."
+    },
+    {
+     "q": "Salomon's House in New Atlantis functions as:",
+     "a": [
+      "A royal palace",
+      "A temple of the state religion",
+      "An institution of organised collaborative research",
+      "A court of final appeal"
+     ],
+     "c": 2,
+     "note": "A research college in fiction — Hall reads it as the invisible college given a publishable form."
     }
    ]
   },
@@ -1863,12 +3041,31 @@
     "Cipher as a response to censorship and persecution"
    ],
    "symbols": [
-    { "g": "▣", "n": "The bilateral A and B forms" },
-    { "g": "🔢", "n": "Numerical substitution" },
-    { "g": "🗝", "n": "The key required to read" }
+    {
+     "g": "▣",
+     "n": "The bilateral A and B forms"
+    },
+    {
+     "g": "🔢",
+     "n": "Numerical substitution"
+    },
+    {
+     "g": "🗝",
+     "n": "The key required to read"
+    }
    ],
-   "figures": ["Francis Bacon", "Trithemius", "John Dee", "Ignatius Donnelly"],
-   "visual": { "archetype": "cipher", "mode": "bilateral", "palette": "violet", "seed": 139 },
+   "figures": [
+    "Francis Bacon",
+    "Trithemius",
+    "John Dee",
+    "Ignatius Donnelly"
+   ],
+   "visual": {
+    "archetype": "cipher",
+    "mode": "bilateral",
+    "palette": "violet",
+    "seed": 139
+   },
    "plate": "The bilateral cipher alphabet",
    "minutes": 24,
    "trial": [
@@ -1893,6 +3090,17 @@
      ],
      "c": 2,
      "note": "The cipher is the printed-page equivalent of the allegory: survival under hostile conditions."
+    },
+    {
+     "q": "An acrostic conceals a message by:",
+     "a": [
+      "Varying the typeface across a passage",
+      "Reading letters in fixed positions, such as the first of each line",
+      "Replacing each letter with a number",
+      "Printing the text in mirror image"
+     ],
+     "c": 1,
+     "note": "Positional extraction, as distinct from the bilateral cipher's two letterforms or numerical substitution."
     }
    ]
   },
@@ -1910,12 +3118,31 @@
     "The lodge floor as a model of the world"
    ],
    "symbols": [
-    { "g": "📐", "n": "Square and compasses" },
-    { "g": "▩", "n": "The checkered pavement" },
-    { "g": "👁", "n": "The all-seeing eye" }
+    {
+     "g": "📐",
+     "n": "Square and compasses"
+    },
+    {
+     "g": "▩",
+     "n": "The checkered pavement"
+    },
+    {
+     "g": "👁",
+     "n": "The all-seeing eye"
+    }
    ],
-   "figures": ["Albert Pike", "Hiram Abiff", "Elias Ashmole", "Anderson"],
-   "visual": { "archetype": "pillars", "mode": "lodge", "palette": "violet", "seed": 140 },
+   "figures": [
+    "Albert Pike",
+    "Hiram Abiff",
+    "Elias Ashmole",
+    "Anderson"
+   ],
+   "visual": {
+    "archetype": "pillars",
+    "mode": "lodge",
+    "palette": "violet",
+    "seed": 140
+   },
    "plate": "The lodge with its pillars and pavement",
    "minutes": 29,
    "trial": [
@@ -1940,6 +3167,17 @@
      ],
      "c": 1,
      "note": "The square still measures, but what it measures changes — the same conversion the whole book traces."
+    },
+    {
+     "q": "The square and compasses together represent:",
+     "a": [
+      "Two trades united in one guild",
+      "The measure of conduct joined to the circumscription of desire",
+      "The earth and the sky as physical regions",
+      "The two pillars of the porch"
+     ],
+     "c": 1,
+     "note": "Square for right action, compasses for keeping within due bounds — the working tools converted to moral instruments."
     }
    ]
   },
@@ -1957,12 +3195,31 @@
     "Miracle narratives read as initiatory instruction"
    ],
    "symbols": [
-    { "g": "☧", "n": "The Chi-Rho" },
-    { "g": "🐟", "n": "The fish of the Piscean age" },
-    { "g": "🍞", "n": "Bread and wine of the mystery" }
+    {
+     "g": "☧",
+     "n": "The Chi-Rho"
+    },
+    {
+     "g": "🐟",
+     "n": "The fish of the Piscean age"
+    },
+    {
+     "g": "🍞",
+     "n": "Bread and wine of the mystery"
+    }
    ],
-   "figures": ["Jesus", "the Essenes", "Valentinus", "Origen"],
-   "visual": { "archetype": "cross", "mode": "mystic", "palette": "violet", "seed": 141 },
+   "figures": [
+    "Jesus",
+    "the Essenes",
+    "Valentinus",
+    "Origen"
+   ],
+   "visual": {
+    "archetype": "cross",
+    "mode": "mystic",
+    "palette": "violet",
+    "seed": 141
+   },
    "plate": "The mystic Christ enthroned",
    "minutes": 28,
    "trial": [
@@ -1987,6 +3244,17 @@
      ],
      "c": 2,
      "note": "The precessional argument from chapter nine returns: the age's sign becomes the age's emblem."
+    },
+    {
+     "q": "Hall reads the gospel miracles primarily as:",
+     "a": [
+      "Literal interruptions of natural law",
+      "Later additions with no early warrant",
+      "Instructional allegories of inner transformation",
+      "Medical reports of unusual recoveries"
+     ],
+     "c": 2,
+     "note": "Sight restored, the dead raised, water turned to wine — each a stage of the candidate's own change, in his reading."
     }
    ]
   },
@@ -2004,12 +3272,31 @@
     "The ankh as cross plus circle: life within the elements"
    ],
    "symbols": [
-    { "g": "✝", "n": "The Latin cross" },
-    { "g": "☥", "n": "The ankh" },
-    { "g": "卍", "n": "The rotating cross" }
+    {
+     "g": "✝",
+     "n": "The Latin cross"
+    },
+    {
+     "g": "☥",
+     "n": "The ankh"
+    },
+    {
+     "g": "卍",
+     "n": "The rotating cross"
+    }
    ],
-   "figures": ["Osiris", "Prometheus", "Odin", "Jesus"],
-   "visual": { "archetype": "cross", "mode": "forms", "palette": "violet", "seed": 142 },
+   "figures": [
+    "Osiris",
+    "Prometheus",
+    "Odin",
+    "Jesus"
+   ],
+   "visual": {
+    "archetype": "cross",
+    "mode": "forms",
+    "palette": "violet",
+    "seed": 142
+   },
    "plate": "The forms of the cross among the nations",
    "minutes": 25,
    "trial": [
@@ -2034,6 +3321,17 @@
      ],
      "c": 2,
      "note": "Universality is the evidence: a figure this widespread is being derived, not borrowed."
+    },
+    {
+     "q": "The ankh differs from a plain cross by adding:",
+     "a": [
+      "A second horizontal arm",
+      "A loop above the crossing",
+      "A diagonal through the centre",
+      "A base for standing upright"
+     ],
+     "c": 1,
+     "note": "The loop sets eternal life above the fourfold material cross — circle and cross in one sign."
     }
    ]
   },
@@ -2051,12 +3349,30 @@
     "The New Jerusalem as the perfected microcosm"
    ],
    "symbols": [
-    { "g": "📜", "n": "The seven-sealed book" },
-    { "g": "🐎", "n": "The four horsemen" },
-    { "g": "🏙", "n": "The foursquare city" }
+    {
+     "g": "📜",
+     "n": "The seven-sealed book"
+    },
+    {
+     "g": "🐎",
+     "n": "The four horsemen"
+    },
+    {
+     "g": "🏙",
+     "n": "The foursquare city"
+    }
    ],
-   "figures": ["John of Patmos", "the Lamb", "the Woman clothed with the Sun"],
-   "visual": { "archetype": "seals", "mode": "apocalypse", "palette": "violet", "seed": 143 },
+   "figures": [
+    "John of Patmos",
+    "the Lamb",
+    "the Woman clothed with the Sun"
+   ],
+   "visual": {
+    "archetype": "seals",
+    "mode": "apocalypse",
+    "palette": "violet",
+    "seed": 143
+   },
    "plate": "The opening of the seven seals",
    "minutes": 27,
    "trial": [
@@ -2081,6 +3397,17 @@
      ],
      "c": 2,
      "note": "Twelve gates and a cubic plan restate the zodiacal body of chapter nine as finished architecture."
+    },
+    {
+     "q": "The repeated sevens of Revelation indicate, in Hall's reading:",
+     "a": [
+      "Seven separate prophecies of unrelated events",
+      "One process described in seven graded stages, several times over",
+      "The seven churches as literal congregations only",
+      "A scribal convention with no content"
+     ],
+     "c": 1,
+     "note": "Churches, seals, trumpets and vials restate a single sevenfold ascent rather than enumerate four sequences."
     }
    ]
   },
@@ -2098,12 +3425,31 @@
     "Poetry as a vehicle for the inner teaching"
    ],
    "symbols": [
-    { "g": "☪", "n": "Crescent and star" },
-    { "g": "◼", "n": "The Ka'aba, the black cube" },
-    { "g": "🕌", "n": "Geometric ornament as theology" }
+    {
+     "g": "☪",
+     "n": "Crescent and star"
+    },
+    {
+     "g": "◼",
+     "n": "The Ka'aba, the black cube"
+    },
+    {
+     "g": "🕌",
+     "n": "Geometric ornament as theology"
+    }
    ],
-   "figures": ["Muhammad", "Rumi", "Al-Ghazali", "Ibn Arabi"],
-   "visual": { "archetype": "crescent", "mode": "islam", "palette": "violet", "seed": 144 },
+   "figures": [
+    "Muhammad",
+    "Rumi",
+    "Al-Ghazali",
+    "Ibn Arabi"
+   ],
+   "visual": {
+    "archetype": "crescent",
+    "mode": "islam",
+    "palette": "violet",
+    "seed": 144
+   },
    "plate": "The Ka'aba at the centre",
    "minutes": 24,
    "trial": [
@@ -2128,6 +3474,17 @@
      ],
      "c": 2,
      "note": "It is an omphalos — the same world-navel function Delphi served in chapter eleven."
+    },
+    {
+     "q": "Islamic geometric ornament carries theological weight because it:",
+     "a": [
+      "Depicts scenes from the Qur'an indirectly",
+      "Expresses unity and infinity without representing any form",
+      "Reproduces the floor plan of the Ka'aba",
+      "Encodes the names of the caliphs"
+     ],
+     "c": 1,
+     "note": "Endless pattern without image is tawhid made visible: unity shown rather than pictured."
     }
    ]
   },
@@ -2145,12 +3502,30 @@
     "Parallels advanced as evidence of a shared origin"
    ],
    "symbols": [
-    { "g": "✤", "n": "The four directions" },
-    { "g": "🪶", "n": "The sacred pipe" },
-    { "g": "☀", "n": "The Aztec calendar stone" }
+    {
+     "g": "✤",
+     "n": "The four directions"
+    },
+    {
+     "g": "🪶",
+     "n": "The sacred pipe"
+    },
+    {
+     "g": "☀",
+     "n": "The Aztec calendar stone"
+    }
    ],
-   "figures": ["Quetzalcoatl", "the Maya astronomers", "the Hopi"],
-   "visual": { "archetype": "rings", "mode": "medicine", "palette": "violet", "seed": 145 },
+   "figures": [
+    "Quetzalcoatl",
+    "the Maya astronomers",
+    "the Hopi"
+   ],
+   "visual": {
+    "archetype": "rings",
+    "mode": "medicine",
+    "palette": "violet",
+    "seed": 145
+   },
    "plate": "The Aztec calendar stone",
    "minutes": 23,
    "trial": [
@@ -2175,6 +3550,17 @@
      ],
      "c": 1,
      "note": "Independent development of the same structures is his strongest form of the common-source argument."
+    },
+    {
+     "q": "The Aztec calendar stone is read by Hall as:",
+     "a": [
+      "A sacrificial altar surface",
+      "A record of dynastic succession",
+      "A cosmological chart of world ages and solar cycles",
+      "A boundary marker of the empire"
+     ],
+     "c": 2,
+     "note": "World ages carved in stone — the same precessional thinking he applied to the zodiac."
     }
    ]
   },
@@ -2192,12 +3578,31 @@
     "The reader addressed as a possible continuer"
    ],
    "symbols": [
-    { "g": "✥", "n": "The passed torch" },
-    { "g": "🜔", "n": "The unbroken chain" },
-    { "g": "◈", "n": "The threshold, now from the other side" }
+    {
+     "g": "✥",
+     "n": "The passed torch"
+    },
+    {
+     "g": "🜔",
+     "n": "The unbroken chain"
+    },
+    {
+     "g": "◈",
+     "n": "The threshold, now from the other side"
+    }
    ],
-   "figures": ["Comte de Saint-Germain", "Cagliostro", "Paracelsus", "Francis Bacon"],
-   "visual": { "archetype": "orrery", "mode": "emissaries", "palette": "violet", "seed": 146 },
+   "figures": [
+    "Comte de Saint-Germain",
+    "Cagliostro",
+    "Paracelsus",
+    "Francis Bacon"
+   ],
+   "visual": {
+    "archetype": "orrery",
+    "mode": "emissaries",
+    "palette": "violet",
+    "seed": 146
+   },
    "plate": "The chain of the emissaries",
    "minutes": 26,
    "trial": [
@@ -2222,6 +3627,17 @@
      ],
      "c": 1,
      "note": "The final chapter converts the book from a survey into an invitation — which is where the training completes."
+    },
+    {
+     "q": "Hall's emissaries are characterised by working:",
+     "a": [
+      "Through official religious hierarchies",
+      "Outside institutions, seeding reform from the margins",
+      "Only within a single named nation",
+      "Exclusively through published books"
+     ],
+     "c": 1,
+     "note": "Saint-Germain and Cagliostro are his type-cases: unaffiliated figures who appear, act and withdraw."
     }
    ]
   }
